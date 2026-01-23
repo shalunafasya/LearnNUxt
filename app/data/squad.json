@@ -1,0 +1,32 @@
+[
+  { "id" : 1,
+    "name" : "Pedri",
+    "position" : "Midfielders",
+    "image" : "/images/barca/08-Pedri.webp"
+  },
+  { "id" : 2,
+    "name" : "Gavi",
+    "position" : "Midfielders",
+    "image" : "/images/barca/06-Gavi.webp"
+  },
+  { "id" : 3,
+    "name" : "Ferran Torres",
+    "position" :"Forward",
+    "image" : "/images/barca/07-Ferran_Torres.webp"
+  },
+  { "id" : 4,
+    "name" : "Raphinha",
+    "position" : "Forward",
+    "image" : "/images/barca/11-Raphinha.webp"
+  },
+  { "id" : 5,
+    "name" : "Frenkie De Jong",
+    "position" : "Midfielders",
+    "image" : "/images/barca/21-De_Jong.webp"
+  },
+  {  "id" : 6,
+    "name" : "Alejandro Balde",
+    "position" : "Defenders",
+    "image" : "/images/barca/03-Balde.webp"
+  }
+]

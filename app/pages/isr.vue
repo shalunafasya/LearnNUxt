@@ -1,31 +1,42 @@
 <script setup>
-  definePageMeta({
-    layout: 'page'
-  })
+definePageMeta({
+  layout: 'page'
+})
 
-  useSeoMeta({
-    title: 'ISR'
-  })
+useSeoMeta({ title: 'ISR' })
 
-  const { data, refresh } = await useAsyncData(
-  'isr-time',
-  async () => ({
-    time: new Date().toLocaleTimeString(),
-    generatedAt: new Date().toISOString()
-  }),
-  { maxAge: 10 }
+const { data, refresh } = await useAsyncData(
+  'isr-page',
+  () => $fetch('/api/isr-time'),
+  {
+    lazy: true,
+    default: () => ({
+      time: '-',
+      generatedAt: '-',
+      cacheUntil: '-'
+    })
+  }
 )
-
 </script>
+
 <template>
-    <PageContainer>
-      <div class="p-8">
+  <PageContainer>
+    <div class="p-8">
       <h1 class="text-2xl font-bold mb-2">ISR Page</h1>
       <p class="mt-2 text-sm opacity-70">
         Cached time: {{ data.time }} <br />
-        Generated at: {{ data.generatedAt }}
+        Generated at: {{ data.generatedAt }} <br />
+        Cache valid until: {{ data.cacheUntil }}
       </p>
-      <UButton class="mt-4 px-4 py-2 bg-primary rounded" @click="refresh">Refresh manual</UButton>
+
+      <UButton class="mt-4" @click="refresh">
+        Revalidate
+      </UButton>
+
+      <p class="mt-5">
+        Halaman ISR menggunakan cache manual pada server. Data hanya diregenerasi
+        ketika cache telah kedaluwarsa atau saat dilakukan revalidasi manual melalui tombol refresh.
+      </p>
     </div>
-    </PageContainer>
+  </PageContainer>
 </template>
