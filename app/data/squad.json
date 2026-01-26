@@ -28,5 +28,25 @@
     "name" : "Alejandro Balde",
     "position" : "Defenders",
     "image" : "/images/barca/03-Balde.webp"
+  },
+  {  "id" : 7,
+    "name" : "Wojciech Szczęsny",
+    "position" : "Goalkeeper",
+    "image" : "/images/barca/25-Szczesny.webp"
+  },
+  {  "id" : 8,
+    "name" : "Pau Cubarsi",
+    "position" : "Defenders",
+    "image" : "/images/barca/02-Cubarsi.webp"
+  },
+  {  "id" : 9,
+    "name" : "Robert Lewandowski",
+    "position" : "Forward",
+    "image" : "/images/barca/09-Lewandowski.webp"
+  },
+  {  "id" : 10,
+    "name" : "Lamine Yamal",
+    "position" : "Forward",
+    "image" : "/images/barca/10-Lamine.webp"
   }
 ]
